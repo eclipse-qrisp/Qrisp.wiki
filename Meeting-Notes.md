@@ -1,5 +1,7 @@
 # Meeting Notes
 
+
+
 ## 2026
 ### March
 [[20.03.2026]]
@@ -12,5 +14,8 @@
 [[06.02.2026]]
 ### January
 [[23.01.2026]]
+
+## Software Engineering Discussion
+[[19.03.2026]]
 
 

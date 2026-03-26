@@ -2,24 +2,26 @@
 
 
 
-## 2026
-### April
+## Eclipse Qrisp Developer Meeting
+### 2026
+#### April
 [[03.04.2026]]
 
-### March
+#### March
 [[20.03.2026]]
 
 [[06.03.2026]]
 
-### February
+#### February
 [[20.02.2026]]
 
 [[06.02.2026]]
-### January
+#### January
 [[23.01.2026]]
 
 ## Software Engineering Discussion
 [[26.03.2026]]
+
 [[19.03.2026]]
 
 

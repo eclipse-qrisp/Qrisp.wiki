@@ -5,3 +5,7 @@ Here you will find information on the roadmap, meeting notes and further organiz
 ## Meeting Notes
 
 [[Meeting Notes]]
+
+## Developer Information
+
+[[Deprecation Policy]]

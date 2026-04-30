@@ -5,6 +5,8 @@
 ## Eclipse Qrisp Developer Meeting
 ### 2026
 #### April
+[[30.04.2026]]
+
 [[17.04.2026]]
 
 [[03.04.2026]]

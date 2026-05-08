@@ -2,7 +2,7 @@
 
 Here you will find information on the roadmap, meeting notes and further organizational info.
 
-## Meeting Notes
+## Meetings
 
 [[Meeting Notes]]
 

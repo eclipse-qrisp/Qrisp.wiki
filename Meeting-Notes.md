@@ -3,6 +3,9 @@
 
 
 ## Eclipse Qrisp Developer Meeting
+The Meeting takes places every second Friday 11:00 - 12:00 CET (even weeks).
+[Meeting Link](https://teams.microsoft.com/meet/35183335066968?p=m25Vspi5zVX0YSbbiX)
+
 ### 2026
 #### April
 [[17.04.2026]]

@@ -6,6 +6,10 @@ Here you will find information on the roadmap, meeting notes and further organiz
 
 [[Meeting Notes]]
 
+[[Eclipse Qrisp Developer Meetings]]
+
+[[Software Engineering Discussions]]
+
 ## Developer Information
 
 [[Deprecation Policy]]

@@ -4,8 +4,6 @@ Here you will find information on the roadmap, meeting notes and further organiz
 
 ## Meetings
 
-[[Meeting Notes]]
-
 [[Eclipse Qrisp Developer Meetings]]
 
 [[Software Engineering Discussions]]

@@ -5,6 +5,7 @@ The Meeting takes places every second Friday 11:00 - 12:00 CET (even weeks).
 This meeting is open for every interested developer and is meant to discuss important points for the continued development of Qrisp.
 We’re looking forward to the discussions!
 
+## Meeting Notes
 ### 2026
 #### April
 [[17.04.2026]]

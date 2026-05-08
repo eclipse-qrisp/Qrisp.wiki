@@ -1,0 +1,21 @@
+# Software Engineering Discussion
+In this meeting topics regarding software engineering around Qrisp are discussed.
+
+If you want to participate, please reach out via the according [Discord Channel](https://discord.gg/7QZmNvRw).
+
+## Meeting Notes
+[[07.05.2026]]
+
+[[30.04.2026]]
+
+[[23.04.2026]]
+
+[[16.04.2026]]
+
+[[09.04.2026]]
+
+[[02.04.2026]]
+
+[[26.03.2026]]
+
+[[19.03.2026]]

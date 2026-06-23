@@ -6,6 +6,8 @@ If you want to participate, please reach out via the according [Discord Channel]
 ## Meeting Notes
 [[18.06.2026]]
 
+[[11.06.2026]]
+
 [[04.06.2026]]
 
 [[07.05.2026]]

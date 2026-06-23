@@ -4,6 +4,8 @@ In this meeting topics regarding software engineering around Qrisp are discussed
 If you want to participate, please reach out via the according [Discord Channel](https://discord.gg/7QZmNvRw).
 
 ## Meeting Notes
+[[18.06.2026]]
+
 [[04.06.2027]]
 
 [[07.05.2026]]

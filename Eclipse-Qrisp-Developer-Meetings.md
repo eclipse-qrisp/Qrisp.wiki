@@ -9,6 +9,8 @@ We’re looking forward to the discussions!
 ### 2026
 
 #### June
+[[23.06.2026]]
+
 [[09.06.2026]]
 
 #### May

@@ -9,6 +9,8 @@ We’re looking forward to the discussions!
 ### 2026
 
 #### July
+[[21.07.2026]]
+
 [[07.07.2026]]
 
 #### June

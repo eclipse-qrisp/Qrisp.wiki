@@ -8,6 +8,9 @@ We’re looking forward to the discussions!
 ## Meeting Notes
 ### 2026
 
+#### August
+[[04.08.2026]]
+
 #### July
 [[21.07.2026]]
 

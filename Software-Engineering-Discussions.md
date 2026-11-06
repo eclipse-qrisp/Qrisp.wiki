@@ -8,6 +8,8 @@ If you want to participate, please reach out via the according [Discord Channel]
 
 [[22.10.2026]]
 
+[[08.10.2026]]
+
 [[10.09.2026]]
 
 [[27.08.2026]]

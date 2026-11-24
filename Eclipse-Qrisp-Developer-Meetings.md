@@ -9,6 +9,7 @@ We’re looking forward to the discussions!
 ### 2026
 
 #### November
+[[24.11.2026]]
 
 #### October
 [[27.10.2026]]
